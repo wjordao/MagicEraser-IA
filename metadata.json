@@ -1,0 +1,7 @@
+{
+  "name": "Magic Eraser AI",
+  "description": "Um editor de fotos avançado que utiliza a inteligência artificial Gemini para remover objetos e detalhes indesejados de suas imagens de forma perfeita.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
